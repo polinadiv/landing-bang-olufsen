@@ -1,1 +1,109 @@
-/* temporary */
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  padding-block: 16px;
+
+  @media (min-width: 744px) {
+    padding-block: 20px;
+  }
+
+  &__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__logo img {
+    width: 140px;
+    height: auto;
+    display: block;
+
+    @media (min-width: 744px) {
+      width: 180px;
+    }
+
+    @media (min-width: 1260px) {
+      width: 228px;
+      height: 24px;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    @media (min-width: 744px) {
+      gap: 16px;
+    }
+  }
+
+  &__phone {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: inherit;
+    text-decoration: none;
+
+    img {
+      width: 20px;
+      height: 20px;
+
+      @media (min-width: 744px) {
+        width: 24px;
+        height: 24px;
+      }
+    }
+
+    &-number {
+      display: none;
+      font-size: 14px;
+    }
+
+    &:hover &-number {
+      display: inline;
+    }
+  }
+
+  &__toggle {
+    display: none;
+  }
+
+  &__burger {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+
+    &-icon {
+      display: block;
+      width: 20px;
+      height: 20px;
+
+      @media (min-width: 744px) {
+        width: 24px;
+        height: 24px;
+      }
+
+      &--hover {
+        display: none;
+      }
+    }
+
+    &:hover {
+      .header__burger-icon {
+        display: none;
+      }
+
+      .header__burger-icon--hover {
+        display: block;
+      }
+    }
+
+    img {
+      pointer-events: none;
+    }
+  }
+}
