@@ -1,0 +1,15 @@
+@use '../abstracts' as *;
+@use 'sass:map';
+
+.l-grid {
+  display: grid;
+  gap: map.get($grid, 'mobile', 'gutter');
+
+  @include mq('md') {
+    gap: map.get($grid, 'tablet', 'gutter');
+  }
+
+  @include mq('lg') {
+    gap: map.get($grid, 'desktop', 'gutter');
+  }
+}

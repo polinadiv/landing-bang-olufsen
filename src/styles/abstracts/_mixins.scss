@@ -1,0 +1,29 @@
+@use 'sass:map';
+@use 'variables' as *;
+@use 'functions' as *;
+
+@mixin mq($breakpoint) {
+  @if map.has-key($breakpoints, $breakpoint) {
+    @media (min-width: map.get($breakpoints, $breakpoint)) {
+      @content;
+    }
+  } @else {
+    @warn "Unknown breakpoint: #{$breakpoint}";
+  }
+}
+
+@mixin container {
+  width: min(100% - #{map.get($grid, 'mobile', 'margin') * 2}, 100%);
+  margin-inline: auto;
+
+  @include mq('md') {
+    width: min(100% - #{map.get($grid, 'tablet', 'margin') * 2}, 100%);
+  }
+
+  @include mq('lg') {
+    width: min(
+      100% - #{map.get($grid, 'desktop', 'margin') * 2},
+      map.get($grid, 'desktop', 'content-width')
+    );
+  }
+}

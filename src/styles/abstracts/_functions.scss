@@ -1,0 +1,14 @@
+@use 'sass:math';
+@use 'sass:map';
+
+@function rem($value) {
+  @return math.div($value, 16px) * 1rem;
+}
+
+@function color($key) {
+  @return map.get($colors, $key);
+}
+
+@function font($key) {
+  @return map.get($fonts, $key);
+}
