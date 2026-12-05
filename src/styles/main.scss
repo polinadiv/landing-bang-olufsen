@@ -1,5 +1,4 @@
-@use 'abstracts';
-@use 'base';
-@use 'layout';
-@use 'modules';
-@use 'state';
+@use "abstracts/variables";
+@use "base/fonts";
+@use "base/reset";
+@use "layout/container";
