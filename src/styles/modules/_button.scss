@@ -13,16 +13,27 @@
   border: none;
   cursor: pointer;
 
-  &--primary {
-    background-color: #f98921;
-    color: #fff;
+  width: 280px;
+  height: 56px;
 
-    &:hover {
-      background-color: #1b2129;
-    }
+  @media (min-width: 744px) {
+    width: 600px;
+  }
 
-    &:active {
-      background-color: #010810;
-    }
+  @media (min-width: 1260px) {
+    width: 324px;
+  }
+}
+
+.button--primary {
+  background-color: #f98921;
+  color: #fff;
+
+  &:hover {
+    background-color: #1b2129;
+  }
+
+  &:active {
+    background-color: #010810;
   }
 }
