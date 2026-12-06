@@ -2,4 +2,6 @@
 @import "./_field.scss";
 @import "./_hero.scss";
 @import "./_nav.scss";
+@import "./_product-card.scss";
+@import "./_recommended.scss";
 @import "./index.scss";
