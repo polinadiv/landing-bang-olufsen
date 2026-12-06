@@ -13,14 +13,22 @@
     }
   }
 
+  &__form {
+    @media (max-width: 743px) {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+
   &__info {
     display: flex;
     flex-direction: column;
     gap: 20px;
     margin-top: 40px;
 
-    @media (min-width: 744px) {
-      margin-top: 0;
+    @media (max-width: 743px) {
+      padding-left: 20px;
     }
   }
 
@@ -47,6 +55,9 @@
     color: var(--color-text-primary);
     text-decoration: none;
     margin: 0;
+    @media (max-width: 743px) {
+      font-size: 15px;
+    }
   }
 
   .button--dark {

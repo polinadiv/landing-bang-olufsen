@@ -28,6 +28,18 @@
 .button--primary {
   background-color: #f98921;
   color: #fff;
+  width: 100%;
+  max-width: 320px;
+  height: 56px;
+
+  @media (min-width: 744px) {
+    width: 600px;
+    max-width: none;
+  }
+
+  @media (min-width: 1260px) {
+    width: 324px;
+  }
 
   &:hover {
     background-color: #1b2129;
