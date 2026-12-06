@@ -4,7 +4,7 @@ import pug from '@vituum/vite-plugin-pug'
 import path from 'path'
 
 export default defineConfig({
-  base: '/',
+  base: '/landing-bang-olufsen/',
   plugins: [vituum(), pug({ root: './src' })],
   resolve: {
     alias: {
